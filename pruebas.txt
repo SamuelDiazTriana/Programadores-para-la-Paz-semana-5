@@ -1,0 +1,11 @@
+Ruta http://localhost:3000
+Al ingresar esta ruta el servidor respondió con el mensaje
+"Servidor activo", confirmando que el servidor está en línea.
+
+Ruta http://localhost:3000/saludo
+Al ingresar esta ruta el servidor respondió con el mensaje
+"Hola comunidad", que es la respuesta definida para esa ruta.
+
+Ruta http://localhost:3000/mensaje/juan
+Al ingresar esta ruta el servidor tomó el parámetro "juan"
+de la URL y respondió con el mensaje personalizado "Hola juan".

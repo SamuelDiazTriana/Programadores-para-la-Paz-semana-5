@@ -1,0 +1,11 @@
+Las APIs representan una herramienta poderosa para que las comunidades puedan
+organizarse y compartir información de manera estructurada y eficiente.
+A través de una API, los miembros de una comunidad pueden enviar reportes
+sobre problemas locales, como daños en infraestructura, cortes de agua o
+situaciones de riesgo, desde cualquier dispositivo conectado a internet.
+Esta información llega de forma ordenada a un servidor central que la procesa
+y la pone a disposición de quienes deben atenderla, como líderes comunitarios.
+Las APIs permiten crear alertas automáticas que notifican a toda la comunidad
+cuando ocurre un evento importante, mejorando los tiempos de respuesta.
+En definitiva, las APIs empoderan a las comunidades para gestionar sus propios
+datos de forma transparente, organizada y accesible para todos.
